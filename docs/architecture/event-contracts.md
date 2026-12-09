@@ -1,6 +1,6 @@
-# NEXUS — Event-Driven Architecture & RabbitMQ Contracts
+# NexusFlow — Event-Driven Architecture & RabbitMQ Contracts
 
-All asynchronous communication across NEXUS microservices flows through **RabbitMQ** using a **Topic Exchange** (`nexus.events`).
+All asynchronous communication across NexusFlow microservices flows through **RabbitMQ** using a **Topic Exchange** (`nexus.events`).
 
 ## 1. Reliability & Production Standards
 * **Exchange Type:** `topic` (`nexus.events`, `durable=True`)

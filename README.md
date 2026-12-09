@@ -1,8 +1,8 @@
-# NEXUS — Distributed Order Processing & E-Commerce Platform
+# NexusFlow — Distributed Order Processing & E-Commerce Platform
 
 A production-grade, event-driven microservices backend engineered with **Python, Django, Django REST Framework, FastAPI, SQLAlchemy (Async), PostgreSQL, Redis, RabbitMQ, NGINX, Docker, Kubernetes, Prometheus, and Grafana**.
 
-NEXUS is architected to solve real-world distributed systems challenges: **Database-per-Service isolation, Choreography-based Saga orchestration, Publisher Confirms, Dead-Letter Queues (DLX/DLQ), Redis Distributed Locking, Idempotent Payment Processing, and ORM/Cache performance optimization**.
+NexusFlow is architected to solve real-world distributed systems challenges: **Database-per-Service isolation, Choreography-based Saga orchestration, Publisher Confirms, Dead-Letter Queues (DLX/DLQ), Redis Distributed Locking, Idempotent Payment Processing, and ORM/Cache performance optimization**.
 
 ---
 
@@ -69,7 +69,7 @@ All asynchronous inter-service communication flows through **RabbitMQ** (`nexus.
 ## 5. Repository Structure
 
 ~~~text
-nexus/
+NexusFlow/
 ├── .github/workflows/ci-cd.yml     # GitHub Actions CI/CD Pipeline
 ├── docs/architecture/              # Mermaid Database ERDs & RabbitMQ Event Contracts
 ├── k8s/                            # Kubernetes Manifests (Deployments, StatefulSets, HPA, Ingress)
