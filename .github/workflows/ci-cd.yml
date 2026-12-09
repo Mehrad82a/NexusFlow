@@ -1,4 +1,4 @@
-name: NEXUS Microservices CI/CD Pipeline
+name: NexusFlow Microservices CI/CD Pipeline
 
 on:
   push:

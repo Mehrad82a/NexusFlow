@@ -1,6 +1,6 @@
-# NEXUS — Database-per-Service Schema Design (ERD)
+# NexusFlow — Database-per-Service Schema Design (ERD)
 
-NEXUS strictly enforces the **Database-per-Service** pattern. Each microservice owns its logical database within PostgreSQL (`nexus_auth_db`, `nexus_product_db`, `nexus_order_db`, `nexus_payment_db`). 
+NexusFlow strictly enforces the **Database-per-Service** pattern. Each microservice owns its logical database within PostgreSQL (`nexus_auth_db`, `nexus_product_db`, `nexus_order_db`, `nexus_payment_db`). 
 
 Cross-service relationships use **UUID references** and **Data Snapshotting** rather than cross-database foreign keys, maintaining loose coupling and eventual consistency via RabbitMQ.
 
